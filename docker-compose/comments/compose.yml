@@ -1,0 +1,11 @@
+services:
+
+  # Example service for NGINX
+  nginx-example:
+    container_name: nginx-example
+    image: nginx:latest
+
+  # Example service for Redis
+  redis-example:
+    container_name: redis-example
+    image: redis:latest

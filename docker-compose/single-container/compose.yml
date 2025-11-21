@@ -1,0 +1,4 @@
+services:
+  nginx-example:
+    container_name: nginx-example
+    image: nginx:latest

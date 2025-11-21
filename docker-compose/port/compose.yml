@@ -1,0 +1,15 @@
+services:
+
+  nginx-example:
+    container_name: nginx-example
+    image: nginx:latest
+    ports:
+      - protocol: tcp
+        published: 8080
+        target: 80
+
+  redis-example:
+    container_name: redis-example
+    image: redis:latest
+    ports:
+      - "6380:6379"

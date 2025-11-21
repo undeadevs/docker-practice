@@ -1,0 +1,19 @@
+services:
+
+  mariadb-example:
+    container_name: mariadb-example
+    image: mariadb:latest
+    restart: always
+    ports:
+      - "3307:3306"
+    environment:
+      MARIADB_ROOT_PASSWORD: secret
+
+  adminer:
+    container_name: adminer-example
+    image: adminer:latest
+    restart: always
+    depends_on:
+      - mariadb-example
+    ports:
+      - "8080:8080"

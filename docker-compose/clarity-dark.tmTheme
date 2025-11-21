@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN"
+ "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>name</key>
+  <string>Clarity Dark (Vim)</string>
+
+  <key>uuid</key>
+  <string>00000000-0000-0000-0000-000000000000</string>
+
+  <key>settings</key>
+  <array>
+
+    <!-- Global / UI -->
+    <dict>
+      <key>settings</key>
+      <dict>
+        <!-- Normal -->
+        <key>background</key>
+        <string>#2C2C3E</string> <!-- DarkViolet -->
+        <key>foreground</key>
+        <string>#8EB0FF</string> <!-- CeruleanBlue -->
+
+        <!-- UI-ish guesses based on Vim groups -->
+        <key>caret</key>
+        <string>#FF8CDC</string> <!-- DeepPink -->
+        <key>selection</key>
+        <string>#3D535C</string> <!-- Visual / CursorLine / DarkSlateGrey -->
+        <key>lineHighlight</key>
+        <string>#3D535C</string> <!-- CursorLine -->
+        <key>invisibles</key>
+        <string>#353A56</string> <!-- DarkSlateBlue -->
+        <key>gutterForeground</key>
+        <string>#6684CF</string> <!-- LineNr / LightCornflowerBlue -->
+      </dict>
+    </dict>
+
+    <!-- Normal text -->
+    <dict>
+      <key>name</key>
+      <string>Normal Text</string>
+      <key>scope</key>
+      <string>text, source</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#8EB0FF</string> <!-- Normal fg -->
+        <key>background</key>
+        <string>#2C2C3E</string> <!-- Normal bg -->
+      </dict>
+    </dict>
+
+    <!-- Keywords (Keyword / Operator / Conditional / Repeat family) -->
+    <dict>
+      <key>name</key>
+      <string>Keywords</string>
+      <key>scope</key>
+      <string>keyword, storage, storage.type, keyword.operator, keyword.control</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#FF8CDC</string> <!-- DeepPink -->
+      </dict>
+    </dict>
+
+    <!-- Functions (Function, Macro, @function.* links) -->
+    <dict>
+      <key>name</key>
+      <string>Functions</string>
+      <key>scope</key>
+      <string>entity.name.function, support.function, meta.function</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#E5E5E5</string> <!-- LightGray -->
+      </dict>
+    </dict>
+
+    <!-- Identifiers (@variable, Identifier, etc.) - italic only in your Vim -->
+    <dict>
+      <key>name</key>
+      <string>Identifiers</string>
+      <key>scope</key>
+      <string>variable, variable.other, entity.name</string>
+      <key>settings</key>
+      <dict>
+        <key>fontStyle</key>
+        <string>italic</string>
+      </dict>
+    </dict>
+
+    <!-- Types (@type, Type, @module, @label, @tag.delimiter) -->
+    <dict>
+      <key>name</key>
+      <string>Types</string>
+      <key>scope</key>
+      <string>storage.type, entity.name.type, support.class, support.type</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#D0A2E7</string> <!-- LavenderBlush -->
+        <key>fontStyle</key>
+        <string>bold</string>
+      </dict>
+    </dict>
+
+    <!-- Strings (@string, String) -->
+    <dict>
+      <key>name</key>
+      <string>Strings</string>
+      <key>scope</key>
+      <string>string, string.quoted, string.regexp, string.interpolated</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#6DDADA</string> <!-- Turqoise -->
+      </dict>
+    </dict>
+
+    <!-- Numbers (@number, Number, @number.float) -->
+    <dict>
+      <key>name</key>
+      <string>Numbers</string>
+      <key>scope</key>
+      <string>constant.numeric</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#FF8CDC</string> <!-- DeepPink -->
+      </dict>
+    </dict>
+
+    <!-- Characters (@character) -->
+    <dict>
+      <key>name</key>
+      <string>Characters</string>
+      <key>scope</key>
+      <string>constant.character, constant.other.character</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#FF8CDC</string> <!-- DeepPink -->
+      </dict>
+    </dict>
+
+    <!-- Special / punctuation (@punctuation.* , Special, Delimiter) -->
+    <dict>
+      <key>name</key>
+      <string>Punctuation / Delimiters</string>
+      <key>scope</key>
+      <string>punctuation, punctuation.definition, punctuation.separator, punctuation.section</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#8EB0FF</string> <!-- CeruleanBlue -->
+      </dict>
+    </dict>
+
+    <!-- Errors -->
+    <dict>
+      <key>name</key>
+      <string>Errors</string>
+      <key>scope</key>
+      <string>invalid, invalid.illegal, syntax.error</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#FF4A80</string> <!-- HotPink -->
+      </dict>
+    </dict>
+
+    <!-- Diff Add (DiffAdd, Added) -->
+    <dict>
+      <key>name</key>
+      <string>Diff Added</string>
+      <key>scope</key>
+      <string>markup.inserted, meta.diff.header.to-file</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#6DDADA</string> <!-- Turqoise -->
+        <key>background</key>
+        <string>#3D535C</string> <!-- DarkSlateGrey -->
+      </dict>
+    </dict>
+
+    <!-- Diff Changed (DiffChanged, Changed) -->
+    <dict>
+      <key>name</key>
+      <string>Diff Changed</string>
+      <key>scope</key>
+      <string>markup.changed</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#8EB0FF</string> <!-- CeruleanBlue -->
+        <key>background</key>
+        <string>#44517A</string> <!-- BlueGray -->
+      </dict>
+    </dict>
+
+    <!-- Diff Deleted (DiffDelete, Removed) -->
+    <dict>
+      <key>name</key>
+      <string>Diff Deleted</string>
+      <key>scope</key>
+      <string>markup.deleted</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#FF8CDC</string> <!-- DeepPink -->
+        <key>background</key>
+        <string>#462F46</string> <!-- Plum -->
+      </dict>
+    </dict>
+
+    <!-- Gutter / Line numbers (LineNr) -->
+    <dict>
+      <key>name</key>
+      <string>Line Numbers</string>
+      <key>scope</key>
+      <string>meta.line-number, meta.gutter</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#6684CF</string> <!-- LightCornflowerBlue -->
+      </dict>
+    </dict>
+
+    <!-- Status line (StatusLine) -->
+    <dict>
+      <key>name</key>
+      <string>Status Line</string>
+      <key>scope</key>
+      <string>meta.status-bar, meta.status-bar.text</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#5674BA</string> <!-- CornflowerBlue -->
+        <key>background</key>
+        <string>#3D344A</string> <!-- RichBlack -->
+      </dict>
+    </dict>
+
+    <!-- Tabs (TabLine / TabLineSel / TabLineFill) -->
+    <dict>
+      <key>name</key>
+      <string>Tab Line</string>
+      <key>scope</key>
+      <string>meta.tab, meta.tab.inactive</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#6F86C2</string> <!-- LilacBlue (TabLine/Fill fg) -->
+        <key>background</key>
+        <string>#353A56</string> <!-- DarkSlateBlue -->
+      </dict>
+    </dict>
+
+    <dict>
+      <key>name</key>
+      <string>Tab Line Selected</string>
+      <key>scope</key>
+      <string>meta.tab.active</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#44517A</string> <!-- BlueGray -->
+        <key>background</key>
+        <string>#B6C7FF</string> <!-- LightLavender -->
+      </dict>
+    </dict>
+
+  </array>
+</dict>
+</plist>

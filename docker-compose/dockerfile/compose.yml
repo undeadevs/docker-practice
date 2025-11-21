@@ -1,0 +1,11 @@
+services:
+
+  php-echo:
+    container_name: php-echo
+    build:
+      context: "./app"
+      dockerfile: Dockerfile
+    image: undeadevs/php-echo:latest
+    restart: always
+    ports:
+      - "8080:8080"

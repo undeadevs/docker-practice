@@ -1,0 +1,24 @@
+services:
+
+  mariadb1:
+    container_name: mariadb1
+    image: mariadb:latest
+    ports:
+      - "3307:3306"
+    environment:
+      MARIADB_ALLOW_EMPTY_ROOT_PASSWORD: 1
+    volumes:
+      - "./data-mariadb1:/var/lib/mysql"
+
+  mariadb2:
+    container_name: mariadb2
+    image: mariadb:latest
+    ports:
+      - "3308:3306"
+    environment:
+      MARIADB_ALLOW_EMPTY_ROOT_PASSWORD: 1
+    volumes:
+      - type: bind
+        source: "./data-mariadb2"
+        target: "/var/lib/mysql"
+        read_only: false

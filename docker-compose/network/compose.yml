@@ -1,0 +1,16 @@
+networks:
+  network_network:
+    name: network_network
+    driver: bridge
+
+services:
+
+  mariadb-example:
+    container_name: mariadb-example
+    image: mariadb:latest
+    ports:
+      - "3307:3306"
+    environment:
+      MARIADB_ALLOW_EMPTY_ROOT_PASSWORD: 1
+    networks:
+      - network_network
